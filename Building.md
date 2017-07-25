@@ -11,7 +11,7 @@ Once completed, you'll have a directory (here named `moonlight-chrome`) containi
 * Python 2.7: https://www.python.org/downloads/release/python-2713/
 * Emscripten: http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html
 
-Make sure they are properly installed by starting your console and typing: `git --version`, `python --version` and `emsdk help`. If no error is printed inside the console, you're good to go!
+__Make sure they are properly installed__ by starting your console and typing: `git --version`, `python --version` and `emsdk help`. If no error is printed inside the console, you're good to go!
 
 ## Install the Chrome Native App SDK
 > This is quoted from [the pepper.js wiki](https://github.com/google/pepper.js/wiki/Getting-Started).
@@ -43,4 +43,4 @@ your system, such as on OSX, you can create a symlink.
 - Go to the directory where you installed Moonlight (select its name)
 - Moonlight should appear in the list
 
-Launch it by clicking "Launch" in the extensions list or via `chrome://apps`
+Launch it by clicking "Launch" in the extensions list or via `chrome://apps`. If making changes, don't forget to __reload the extension__ by clicking "Reload" in chrome://extensions and running `make` if you've changed the NaCl module!
