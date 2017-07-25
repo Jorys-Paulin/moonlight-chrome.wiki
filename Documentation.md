@@ -1,4 +1,4 @@
-| Windows 7		| MacOS		| Lynix		|
+| Windows 7		| MacOS		| Linux		|
 | --------------------- |:-------------:| -----:|
 | [Needed info & tools](https://github.com/Jorys-Paulin/moonlight-chrome/wiki/Needed-info-&-tools)	|		|	|
 | [Download & Installing](https://github.com/Jorys-Paulin/moonlight-chrome/wiki/Download-&-Installing)	|		|	|
