@@ -49,7 +49,7 @@ Start installing Python. Then make sure Python is in the PATH Environment Variab
 Check if Python is in the PATH variable. Else you want to edit, and _add_ Python to the PATH variable.  
 `;C:\SDKs and Languages\Python27` to the end of that string.   
 Like: `C:\p\a\t\h;C:\ProgramData\Oracle\Java\javapath;C:\SDKs and Languages\Python27`   
-Now while inside the "SDKs and Languages" folder. Right-click. Then click, and open "Git Bash Here"   
+While inside the "SDKs and Languages" folder. Right-click. Then click, and open "Git Bash Here"   
 Type `git clone git@github.com:google/pepper.js.git` and let it finish.   
 Go into your "SDKs and Languages/nacl_sdk/pepper_*" folder, and copy your location   
 Add a new Environment Variable with the name `NACL_SDK_ROOT`   
