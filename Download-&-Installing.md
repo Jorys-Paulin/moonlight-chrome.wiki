@@ -37,3 +37,26 @@ If you don't want this popup every time you launch Chrome:
 [Here](https://stackoverflow.com/a/30361260)'s a script that will disable it when run as admin while Chrome is closed.   
 Note: The popup will return when Chrome updates.   
 So you might wanna keep the file or get it again.   
+
+# Build
+
+Make a folder in `C:\` Call it "SDKs and Languages" Download, and put these things there:   
+[Chrome Native Client SDK (NaCl SDK)](https://developer.chrome.com/native-client/sdk/download), [git](https://git-scm.com/downloadsand), [Emscripten SDK](http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html), and [Python 2.7(.13)](https://www.python.org/downloads/release/python-2713/). If not already installed.   
+Extract `nacl_sdk` inside "SDKs and Languages", and delete the zip   
+Start installing Python. Then make sure Python is in the PATH Environment Variables   
+[Add/Edit Environment Variables](http://pythoncentral.io/add-python-to-path-python-is-not-recognized-as-an-internal-or-external-command/): System > Advanced system settings > Environment Variables.     
+Check if Python is in the PATH variable. Else you want to edit, and _add_ Python to the PATH variable.  
+`;C:\SDKs and Languages\Python27` (or whatever the path to your Python installation is) to the end of that string.   
+Like: `C:\path\to\some\thing;C:\ProgramData\Oracle\Java\javapath;C:\SDKs and Languages\Python27`   
+Now while inside the "SDKs and Languages" folder. Right-click. Then click, and open "Git Bash Here"   
+Type `git clone git@github.com:google/pepper.js.git` and let it finish.   
+Go into your "SDKs and Languages/nacl_sdk/pepper_*" folder, and copy your location   
+Add a new Environment Variable with the name `NACL_SDK_ROOT`   
+And then paste the path you copied before as the value. Like: `C:\SDKs and Languages\nacl_sdk\pepper_49`   
+Go to "SDKs and Languages" and open "Git Bash Here" again.   
+`git clone https://github.com/moonlight-stream/moonlight-chrome.git`   
+Let it finish. Now go into the new moonlight-chrome folder, and open Git Bash there.   
+If you ever wanna update moonlight-chrome. Type: `git pull`   
+Finally do `git submodule update --init --recursive`   
+Run the "make.bat" file, and you should be done.   
+Just set "C:\SDKs and Languages\moonlight-chrome" as an unpacked extension.
