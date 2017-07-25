@@ -42,7 +42,7 @@ So you might wanna keep the file or get it again.
 
 Make a folder in `C:\` Call it "SDKs and Languages" (This is where all the things will be kept.   
 Guide will use that. But you _can_ change the name/location.) Download, and put these things there:   
-[Chrome Native Client SDK (NaCl SDK)](https://developer.chrome.com/native-client/sdk/download), [git](https://git-scm.com/downloadsand), [Emscripten SDK](http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html), and [Python 2.7(.13)](https://www.python.org/downloads/release/python-2713/).   
+[Chrome Native Client SDK (NaCl SDK)](https://developer.chrome.com/native-client/sdk/download), [git-scm](https://git-scm.com/downloadsand), [Emscripten SDK](http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html), and [Python 2.7(.13)](https://www.python.org/downloads/release/python-2713/).   
 If not already installed. Extract `nacl_sdk` inside "SDKs and Languages", and delete the zip   
 Start installing Python. Then make sure Python is in the PATH Environment Variables   
 [Add/Edit Environment Variables](http://pythoncentral.io/add-python-to-path-python-is-not-recognized-as-an-internal-or-external-command/): System > Advanced system settings > Environment Variables.     
