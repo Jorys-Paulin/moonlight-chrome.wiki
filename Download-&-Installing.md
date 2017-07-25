@@ -52,7 +52,8 @@ Now while inside the "SDKs and Languages" folder. Right-click. Then click, and o
 Type `git clone git@github.com:google/pepper.js.git` and let it finish.   
 Go into your "SDKs and Languages/nacl_sdk/pepper_*" folder, and copy your location   
 Add a new Environment Variable with the name `NACL_SDK_ROOT`   
-And then paste the path you copied before as the value. Like: `C:\SDKs and Languages\nacl_sdk\pepper_49`   
+And then paste the path you copied before as the value.   
+Like: `C:\SDKs and Languages\nacl_sdk\pepper_49`   
 Go to "SDKs and Languages" and open "Git Bash Here" again.   
 `git clone https://github.com/moonlight-stream/moonlight-chrome.git`   
 Let it finish. Now go into the new moonlight-chrome folder, and open Git Bash there.   
