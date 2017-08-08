@@ -1,8 +1,8 @@
 ## Chrome Troubleshooting:
 
-Make sure Chrome is up to date: `chrome://settings/help`   
-
-Check if Video Decoding, and WebGL are supported or enabled: `chrome://gpu`   
+- Make sure Chrome is up to date: `chrome://settings/help`   
+- Check if Video Decoding, and WebGL are supported or enabled: `chrome://gpu`
+- Make sure you disabled HDR on your client (`chrome://flags/#enable-hdr` flag, see [#292](https://github.com/moonlight-stream/moonlight-chrome/issues/292))
 
 ## GeForce Experience Troubleshooting:
 
