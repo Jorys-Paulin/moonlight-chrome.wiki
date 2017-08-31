@@ -44,3 +44,4 @@ your system, such as on OSX, you can create a symlink.
 - Moonlight should appear in the list
 
 Launch it by clicking "Launch" in the extensions list or via `chrome://apps`. If making changes, don't forget to __reload the extension__ by clicking "Reload" in chrome://extensions and running `make` if you've changed the NaCl module!
+Chrome will now remember you that you have an unpacked extension that could lead to security problems. To remove this message, we recommend you **disable the extension** when you're not using it.
