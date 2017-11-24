@@ -66,4 +66,4 @@ Just set "C:\SDKs and Languages\moonlight-chrome" as an unpacked extension.
    
 Some finished builds [here](https://mega.nz/#F!fQ8kSAzL!b_QgzOeVxFFmhBleEZ4REg). Other useful stuff is in there as well. (Right-click file, and download)   
 Such as a bat file that opens all the needed ports in your Firewall. (Run as admin)   
-A bat file that disables the Chrome extension dev warning. (Run as admin)
+A bat file that disables the Chrome extension dev warning. (Run as admin when Chrome is clossed)
