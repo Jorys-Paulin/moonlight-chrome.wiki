@@ -11,7 +11,7 @@ So if you can’t download the crx file or drag & drop to install. See [method 2
 
 ## Method 2:
 
-~~Download the latest `Source code (zip)` from [realeses](https://github.com/moonlight-stream/moonlight-chrome/releases).~~
+~~Download the latest `Source code (zip)` from [realeses](https://github.com/moonlight-stream/moonlight-chrome/releases).~~   
 (*This does not work. Look at the end of [#builds](https://github.com/Jorys-Paulin/moonlight-chrome/wiki/Download-&-Installing#build)*)      
 Extract it, and move the contents somewhere you’ll remember, and _not move around_.   
 (Something like `C:\Unpacked Chrome Extensions\Moonlight-chrome` for example)   
