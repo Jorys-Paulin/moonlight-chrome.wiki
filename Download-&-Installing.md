@@ -64,6 +64,6 @@ Finally do `git submodule update --init --recursive`
 Run the "make.bat" file, and you should be done.   
 Just set "C:\SDKs and Languages\moonlight-chrome" as an unpacked extension.   
    
-Some builds are available [here](https://mega.nz/#F!fQ8kSAzL!b_QgzOeVxFFmhBleEZ4REg). Other useful stuff is in there as well.   
+Some builds are available [here](https://mega.nz/#F!fQ8kSAzL!b_QgzOeVxFFmhBleEZ4REg). Other useful stuff is in there as well. (Just right click the file, and download)   
 Such as a bat file that opens all the needed ports in your Firewall. (Run as admin)   
 A bat file that disables the Chrome extension dev warning. (Run as admin)
