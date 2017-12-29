@@ -31,9 +31,10 @@ your system, such as on OSX, you can create a symlink.
 `sudo ln -s /usr/bin/python /usr/bin/python2`
 
 ## Compiling the NaCl module
+The compile process has been done in **Windows only** for now
 - Go to the directory where you downloaded the code: `cd moonlight-chrome` for example
 - Open up your console: _Shift+RightClick_ on Windows
-- Type in `make`: the console should log some information
+- Type in `make.bat`: the console should log some information
 - When it's done, you can move over to the final step
 
 ## Adding the extension in Chrome
