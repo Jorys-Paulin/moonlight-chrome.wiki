@@ -7,7 +7,7 @@ You can get the code in different ways:
 Once completed, you'll have a directory (here named `moonlight-chrome`) containing the code of the application. Go inside it and install the requirements.
 
 ## Requirements
-* Git: https://git-scm.com/
+* Git: https://git-scm.com/downloads
 * Python 2.7: https://www.python.org/downloads/release/python-2713/
 * Emscripten: http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html
 
