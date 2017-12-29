@@ -6,15 +6,12 @@
 
 ## GeForce Experience Troubleshooting:
 
-Make sure GeForce Experience, and video drivers are up to date.   
-
-Make sure GameStream is on in GeForce Experience:   
-GeForce Experience > Settings > wait for left tabs to load > Shield > GameStream > On (Green)  
-
-Check if anything shows up when you go to `YourLocalIPHere:47989/serverinfo`   
-if something does you should be fine.   
-
-If `nvstreamer.exe` is running. Try ending it with taskmanager.   
+- Make sure GeForce Experience, and video drivers are up to date.   
+- Make sure GameStream is on in GeForce Experience:   
+`GeForce Experience > Settings > wait for left tabs to load > Shield > GameStream > On (Green)`  
+- Check if anything shows up when you go to `<geforce-pc-ip>:47989/serverinfo`   
+if something does show up you should be fine.   
+- If `nvstreamer.exe` is running. Try ending it with taskmanager.   
 Then disable, and re-enable GameStream from within GeForce Experience.   
 
 ## Moonlight Troubleshooting:
@@ -35,7 +32,7 @@ This can be edited manually. But here is a script that will do it for you.
 Just copy it, and paste it into a txt file.   
 Then rename the file extension to a bat file, and run it as admin.   
 
-```
+```bat
 @echo off
 
 cd /d "%~dp0"
