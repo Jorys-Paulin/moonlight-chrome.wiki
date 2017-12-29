@@ -1,9 +1,9 @@
 ## Method 1:
 
-Download the latest `moonlight-chrome.crx` from [realeses](https://github.com/moonlight-stream/moonlight-chrome/releases).   
-Open `chrome://extensions/` Make sure `Developer Mode` is on.   
-Drag, and drop the `moonlight-chrome.crx` file you downloaded before.   
-Into the extensions page. It should now install.   
+1. Download the latest `moonlight-chrome.crx` from [realeses](https://github.com/moonlight-stream/moonlight-chrome/releases).   
+2. Open up `chrome://extensions/`Make sure `Developer Mode` is on.   
+3. Drag, and drop the `moonlight-chrome.crx` file you downloaded before.   
+4. Into the extensions page. It should now install.   
 
 Note: This method might not work for some because of how strict   
 Google is with none-chrome-store extensions.   
