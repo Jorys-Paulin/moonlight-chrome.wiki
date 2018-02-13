@@ -34,6 +34,7 @@ your system, such as on OSX, you can create a symlink.
 The compile process has been done in **Windows only** for now
 - Go to the directory where you downloaded the code: `cd moonlight-chrome` for example
 - Open up your console: _Shift+RightClick_ on Windows
+- Type in `git submodule update --init --recursive` to init git submodules required for building
 - Type in `make.bat`: the console should log some information
 - When it's done, you can move over to the final step
 
